@@ -142,29 +142,6 @@ Originally we planned to include this feature because:
 
 I learned that we need to playtest more often since when others tried it, it was very hard to play.
 
-# Technical Highlights
-
-## System Spotlight: [Feature Name]
-
-![Feature Screenshot](assets/images/feature.png)
-
-### Objective
-
-Describe what the system needed to accomplish.
-
-### Implementation
-
-Describe:
-- Architecture
-- Logic
-- Tools used
-
-### Challenges
-
-Explain any technical difficulties and how they were resolved.
-
----
-
 # Final Build
 
 ## Final Gameplay
