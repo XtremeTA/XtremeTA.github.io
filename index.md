@@ -121,26 +121,6 @@ Describe:
 
 ---
 
-## Phase 3: Iteration and Refinement
-
-### Problem
-
-Describe an issue encountered during development.
-
-![Before](assets/images/before.png)
-
-### Solution
-
-Explain how you solved the problem.
-
-![After](assets/images/after.png)
-
-### Results
-
-Discuss improvements and player feedback.
-
----
-
 # Features That Were Cut
 
 ## 3D First-Person Perspective
