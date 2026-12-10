@@ -15,7 +15,7 @@ title: Arcade Project Portfolio
 
 🔗 **Team Portfolio:** [Insert Link Here]
 
-🎮 **Playable Build:** [Insert Link Here]
+🎮 **Playable Build:** [Here](https://hale730.itch.io/ten-courts)
 
 📂 **GitHub Repository:** [Here](https://github.com/XtremeTA/NextLevel)
 
@@ -53,7 +53,7 @@ Ten Courts is a like a different take on Breakout. The game focuses on hitting t
 
 # My Role and Responsibilities
 
-Throughout development I primarily worked as a **[Role Title]**.
+Throughout development I primarily worked as a **Programmer**.
 
 ## Major Contributions
 
@@ -247,7 +247,7 @@ Through this project I gained experience with:
 
 🔗 Team Portfolio: [Insert Link]
 
-🎮 Playable Build: [Insert Link]
+🎮 Playable Build: [Here](https://hale730.itch.io/ten-courts)
 
 📂 GitHub Repository: [Here](https://github.com/XtremeTA/NextLevel)
 
