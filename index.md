@@ -91,7 +91,7 @@ At the beginning of the project, I focused on identifying the core gameplay syst
 
 ## Phase 2: Building Core Systems
 
-![Development Screenshot](assets/images/development2.png)
+![Development Screenshot](assets/images/development2.gif)
 ![Development Screenshot](assets/images/development1.png)
 
 Once the prototype was functional, I began developing the systems that supported the game experience.
