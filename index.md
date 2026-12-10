@@ -27,7 +27,7 @@ title: Arcade Project Portfolio
 
 ## Description
 
-Ten Courts is a Unity-based arcade game where players [describe core gameplay objective]. The game focuses on [main mechanics, gameplay loop, or unique features].
+Ten Courts is a like a different take on Breakout. The game focuses on hitting the ball and breaking the bricks. Also it focuses on surviving since the the floor is breakable.
 
 ### Project Information
 
