@@ -100,14 +100,12 @@ Once the prototype was functional, I began developing the systems that supported
 
 #### Player Controller
 
-Describe:
-- Goals
-- Challenges
-- Final implementation
+- Goals: Make the player easy to control, and make it easy to hit the ball.
+- Challenges: Make the parry match the animation.
+- Final implementation: The player can move, dash, jump and hit the ball. Though it does feel uncomfortable to jump by moving the joystick up.
 
 #### Enemy System
 
-Describe:
 - Split enemies: One of the starter enemies. When it hits the floor, it splits into two and crawls on the floor.
 - Bomb: When it hits the floor, it will attempt to blow up. If it does, it does major damage to the floor. You can hit it back up and destroy more bricks.
 - Dragon: It will try to attack you when it's rising from the bottom of the screen. It also takes out a column of bricks.
@@ -115,10 +113,8 @@ Describe:
 
 #### User Interface
 
-Describe:
-- Early design
-- Revisions
-- Final outcome
+- Since there were walls, my team decided to put the UI on the walls.
+- I made the UI a bit bigger, and changed some assets. Also added controls to the UI.
 
 ---
 
@@ -163,13 +159,7 @@ I learned that we need to playtest more often since when others tried it, it was
 
 ## What I'm Most Proud Of
 
-I did make the idea of the what the game would be.
-
----
-
-## Biggest Challenge
-
-Discuss the most difficult obstacle you encountered and how you addressed it.
+I did make the idea of the what the game would be. Even though it's very hard, it does give you the exact emotions that our team was aiming for.
 
 ---
 
