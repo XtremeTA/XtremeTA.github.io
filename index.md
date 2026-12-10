@@ -17,7 +17,7 @@ title: Arcade Project Portfolio
 
 🎮 **Playable Build:** [Insert Link Here]
 
-📂 **GitHub Repository:** [Insert Link Here]
+📂 **GitHub Repository:** [[Here]](https://github.com/XtremeTA/NextLevel)
 
 📹 **Gameplay Video:** [Insert Link Here]
 
@@ -249,6 +249,6 @@ Through this project I gained experience with:
 
 🎮 Playable Build: [Insert Link]
 
-📂 GitHub Repository: [Insert Link]
+📂 GitHub Repository: [[Here]](https://github.com/XtremeTA/NextLevel)
 
 📹 Gameplay Video: [Insert Link]
