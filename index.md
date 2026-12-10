@@ -5,7 +5,7 @@ title: Arcade Project Portfolio
 
 # Arcade Project Portfolio
 
-## [Game Name]
+## Ten Courts
 
 *Gameplay Programmer | Unity Developer | Team Member*
 
@@ -27,7 +27,7 @@ title: Arcade Project Portfolio
 
 ## Description
 
-[Game Name] is a Unity-based arcade game where players [describe core gameplay objective]. The game focuses on [main mechanics, gameplay loop, or unique features].
+Ten Courts is a Unity-based arcade game where players [describe core gameplay objective]. The game focuses on [main mechanics, gameplay loop, or unique features].
 
 ### Project Information
 
