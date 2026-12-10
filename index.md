@@ -91,6 +91,7 @@ At the beginning of the project, I focused on identifying the core gameplay syst
 
 ## Phase 2: Building Core Systems
 
+![Development Screenshot](assets/images/development2.gif)
 ![Development Screenshot](assets/images/development1.png)
 
 Once the prototype was functional, I began developing the systems that supported the game experience.
@@ -107,9 +108,10 @@ Describe:
 #### Enemy System
 
 Describe:
-- How enemies behave
-- Testing process
-- Improvements over time
+- Split enemies: One of the starter enemies. When it hits the floor, it splits into two and crawls on the floor.
+- Bomb: When it hits the floor, it will attempt to blow up. If it does, it does major damage to the floor. You can hit it back up and destroy more bricks.
+- Dragon: It will try to attack you when it's rising from the bottom of the screen. It also takes out a column of bricks.
+- Latcher: You can't hurt this enemy. It will latch on a piece of the floor. It will go away after some time.
 
 #### User Interface
 
@@ -117,26 +119,6 @@ Describe:
 - Early design
 - Revisions
 - Final outcome
-
----
-
-## Phase 3: Iteration and Refinement
-
-### Problem
-
-Describe an issue encountered during development.
-
-![Before](assets/images/before.png)
-
-### Solution
-
-Explain how you solved the problem.
-
-![After](assets/images/after.png)
-
-### Results
-
-Discuss improvements and player feedback.
 
 ---
 
@@ -160,29 +142,6 @@ Originally we planned to include this feature because:
 ### What I Learned
 
 I learned that we need to playtest more often since when others tried it, it was very hard to play.
-
-# Technical Highlights
-
-## System Spotlight: [Feature Name]
-
-![Feature Screenshot](assets/images/feature.png)
-
-### Objective
-
-Describe what the system needed to accomplish.
-
-### Implementation
-
-Describe:
-- Architecture
-- Logic
-- Tools used
-
-### Challenges
-
-Explain any technical difficulties and how they were resolved.
-
----
 
 # Final Build
 
