@@ -35,7 +35,7 @@ Ten Courts is a Unity-based arcade game where players [describe core gameplay ob
 |-----------|-----------|
 | Engine | Unity |
 | Genre | Arcade |
-| Team Size | X Members |
+| Team Size | 5 Members |
 | Semester | Fall 2026 |
 | My Role | Gameplay Programmer |
 
