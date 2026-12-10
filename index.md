@@ -210,7 +210,7 @@ Explain any technical difficulties and how they were resolved.
 
 ## What I'm Most Proud Of
 
-Discuss your biggest accomplishment on the project.
+I did make the idea of the what the game would be.
 
 ---
 
