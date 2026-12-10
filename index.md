@@ -13,9 +13,7 @@ title: Arcade Project Portfolio
 
 ### Quick Links
 
-🔗 **Team Portfolio:** [Insert Link Here]
-
-🎮 **Playable Build:** [Here](https://hale730.itch.io/ten-courts)
+🎮 **Playable Build & Team Portfolio:** [Here](https://hale730.itch.io/ten-courts)
 
 📂 **GitHub Repository:** [Here](https://github.com/XtremeTA/NextLevel)
 
@@ -144,27 +142,24 @@ Discuss improvements and player feedback.
 
 # Features That Were Cut
 
-## Feature Name
+## 3D First-Person Perspective
 
 ![Concept Art](assets/images/cutfeature.png)
 
 Originally we planned to include this feature because:
 
-- Reason 1
-- Reason 2
+- It was also a different take on breakout
 
 ### Why It Was Removed
 
-Discuss:
 - Time constraints
 - Scope concerns
 - Technical limitations
+- Also I was concerned that it wouldn't really play well to begin with
 
 ### What I Learned
 
-Reflect on what the decision taught you about development.
-
----
+I learned that we need to playtest more often since when others tried it, it was very hard to play.
 
 # Technical Highlights
 
@@ -244,9 +239,8 @@ Through this project I gained experience with:
 
 # Links
 
-🔗 Team Portfolio: [Insert Link]
 
-🎮 Playable Build: [Here](https://hale730.itch.io/ten-courts)
+🎮 Playable Build & Team Portfolio: [Here](https://hale730.itch.io/ten-courts)
 
 📂 GitHub Repository: [Here](https://github.com/XtremeTA/NextLevel)
 
