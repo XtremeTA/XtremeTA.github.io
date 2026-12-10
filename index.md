@@ -199,10 +199,9 @@ Explain any technical difficulties and how they were resolved.
 
 ### Completed Features
 
-- Feature 1
-- Feature 2
-- Feature 3
-- Feature 4
+- Added enemies
+- Breakable floor
+- Scoreboard
 
 ---
 
