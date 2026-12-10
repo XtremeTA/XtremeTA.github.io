@@ -107,9 +107,10 @@ Describe:
 #### Enemy System
 
 Describe:
-- How enemies behave
-- Testing process
-- Improvements over time
+- Split enemies: One of the starter enemies. When it hits the floor, it splits into two and crawls on the floor.
+- Bomb: When it hits the floor, it will attempt to blow up. If it does, it does major damage to the floor. You can hit it back up and destroy more bricks.
+- Dragon: It will try to attack you when it's rising from the bottom of the screen. It also takes out a column of bricks.
+- Latcher: You can't hurt this enemy. It will latch on a piece of the floor. It will go away after some time.
 
 #### User Interface
 
